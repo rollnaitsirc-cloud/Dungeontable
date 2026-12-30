@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Dungeon Table</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body class="theme-dark">
+  <header class="topbar">
+    <h1>Dungeon Table</h1>
+    <nav class="nav-tabs">
+      <button data-view="gm" class="active">Mesa (DM)</button>
+      <button data-view="maps">Mapas</button>
+      <button data-view="net">Red local</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section id="view-gm" class="view active">
+      <canvas id="board-canvas"></canvas>
+    </section>
+
+    <section id="view-maps" class="view">
+      <button id="btn-new-map">Nuevo mapa (5 pies)</button>
+      <ul id="maps-list"></ul>
+    </section>
+
+    <section id="view-net" class="view">
+      <p>Modo host en tablet Android (Wi-Fi / hotspot local).</p>
+      <button id="btn-test-local">Probar estado local</button>
+      <pre id="net-log"></pre>
+    </section>
+  </main>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
